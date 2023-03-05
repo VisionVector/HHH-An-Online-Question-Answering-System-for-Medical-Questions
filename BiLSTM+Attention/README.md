@@ -51,12 +51,8 @@ def shared_model(_input):
 
 You need to download the `GoogleNews-vectors-negative300.bin.gz` from [this link](https://drive.google.com/file/d/0B7XkCwpI5KDYNlNUTTlSS21pQmM/edit?usp=sharing).
 
-## Training and evaluation
+## Running
 
 `python train.py`
 
 You can type `en` and then type `yes` to load the word2vec embedding.
-
-## Testing on some examples
-
-`python predict.py`

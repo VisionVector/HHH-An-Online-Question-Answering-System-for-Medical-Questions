@@ -77,11 +77,6 @@ Download punkt using the following way.
 >>> nltk.download('punkt')
 ```
 
-## Training and evaluation
+## Running
 
 `python train.py`
-
-## Testing on some examples
-
-`python predict.py`
-

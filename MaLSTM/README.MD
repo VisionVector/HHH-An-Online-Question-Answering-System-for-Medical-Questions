@@ -9,10 +9,6 @@ Download `corpora/stopwords` using the following way.
 >>> nltk.download('stopwords')
 ```
 
-## Training and evaluation
+## Running
 
 `python train.py`
-
-## Testing on some examples
-
-`python predict.py`
